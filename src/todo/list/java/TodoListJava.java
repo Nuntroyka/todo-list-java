@@ -1,20 +1,19 @@
 /*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ * GAGNON Alban, Groupe D, 2A
  */
 package todo.list.java;
 
-/**
- *
- * @author ludog
- */
 public class TodoListJava {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+        Tache t1 = new Tache("acheter du pain");
+        t1.check();
+        t1.uncheck();
+        t1.uncheck();
+        System.out.println(t1.toString());
+        t1.check();
+        t1.check();
+        System.out.println(t1.toString());
     }
-    
+
 }
