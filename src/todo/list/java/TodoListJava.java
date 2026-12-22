@@ -13,7 +13,8 @@ public class TodoListJava {
         Scanner sc = new Scanner(System.in);
         boolean continuer = true;
         while (continuer) {
-            System.out.println("Bienvenue dans le menu :\n Tapez 1 pour ajouter une tache\n Tapez 2 pour afficher les taches\n Tappez 0 pour quitter le menu");
+            System.out.println("Bienvenue dans le menu :\n Tapez 1 pour ajouter une tache\n Tapez 2 pour afficher les taches");
+            System.out.println("Tapez 3 pour valider une tache\n Tapez 4 pour invalider une tache\n Tappez 0 pour quitter le menu");
             int a = Integer.parseInt(sc.nextLine());
             switch (a) {
                 case 1:
@@ -35,6 +36,40 @@ public class TodoListJava {
                     break;
                 case 0:
                     continuer = false;
+                    break;
+                case 3:
+                    if (taches.isEmpty()) {
+                        System.out.println("Aucune tache a valider");
+                    } else {
+                        for (int i = 0; i < taches.size(); i++) {
+                            System.out.println((i + 1) + ". " + taches.get(i));
+                        }
+
+                        System.out.println("Quelle tache souhaitez-vous valider ? Tapez son numéro");
+                        int pos = Integer.parseInt(sc.nextLine()) - 1;
+                        while (pos < 0 || pos >= taches.size()) {
+                            System.out.println("Ce numéro de tache n'existe pas, veuillez réessayer");
+                            pos = Integer.parseInt(sc.nextLine()) - 1;
+                        }
+                        taches.get(pos).check();
+                    }
+                    break;
+                case 4:
+                    if (taches.isEmpty()) {
+                        System.out.println("Aucune tache a invalider");
+                    } else {
+                        for (int i = 0; i < taches.size(); i++) {
+                            System.out.println((i + 1) + ". " + taches.get(i));
+                        }
+
+                        System.out.println("Quelle tache souhaitez-vous invalider ? Tapez son numéro");
+                        int posi = Integer.parseInt(sc.nextLine()) - 1;
+                        while (posi < 0 || posi >= taches.size()) {
+                            System.out.println("Ce numéro de tache n'existe pas, veuillez réessayer");
+                            posi = Integer.parseInt(sc.nextLine()) - 1;
+                        }
+                        taches.get(posi).uncheck();
+                    }
                     break;
                 default:
                     System.out.println("Ce choix n'est pas dans la liste, reessayez");
