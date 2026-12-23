@@ -14,7 +14,7 @@ Une application console de gestion de taches
 
 
 
-\## Fonctionnalités 
+\## Fonctionnalites
 
 Il y a un menu pour cette todo list, qui contient 6 possibilites :
 
@@ -38,11 +38,23 @@ NetBeans afin de faire un code java. Utilisation d'un Scanner, d'une ArrayList, 
 
 
 
-Également Git Bash et GitHub.
+Egalement Git Bash et GitHub.
 
 
 
 \## Limites
 
-Le code marche uniquement lance, les taches s'effacent quand on quitte le menu.
+Le code marche uniquement lance, les taches s'effacent quand on quitte le menu et donc ferme le code, il n'y a pas de sauvegarde memoire.
+
+
+
+\## Comment ouvrir le programme
+
+\*\*1/\*\* Cloner le depot ou le telecharger. git clone https://github.com/Nuntroyka/todo-list-java.git
+
+\*\*2/\*\* Aller dans NetBeans, puis Fichier ->Ouvrir un projet et choisir le dossier todo-list-java.
+
+\*\*3/\*\* Lancer TodoListJava.
+
+\*\*4/\*\* Dans la console, entrez ce que l'on veut faire avec le numero.
 
